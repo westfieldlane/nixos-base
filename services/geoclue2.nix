@@ -1,3 +1,3 @@
 { lib, ... }: {
-  services.geoclue2.enable = lib.mkForce false;
+  services.geoclue2.enable = lib.mkOverride 90 false;
 }

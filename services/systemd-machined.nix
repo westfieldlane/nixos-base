@@ -16,7 +16,6 @@
     RestrictNamespaces = true;
     RestrictRealtime = true;
     RestrictSUIDSGID = true;
-    RestrictAddressFamilies = [ "AF_UNIX" ];
     MemoryDenyWriteExecute = true;
     SystemCallArchitectures = "native";
   };

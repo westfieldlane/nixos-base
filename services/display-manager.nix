@@ -53,7 +53,7 @@
       DevicePolicy = "closed";
       UMask = 77;
       LogLevelMax = "debug";
-      KeyringMode = lib.mkForce "private";
+      KeyringMode = lib.mkOverride 90 "private";
     };
   };
 }
